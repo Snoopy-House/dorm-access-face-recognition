@@ -1,0 +1,180 @@
+{
+  "description": "Olivetti 公开数据对应的模拟住户；显示名均为虚构，不代表数据人物身份。",
+  "residents": {
+    "0": {
+      "display_name": "模拟住户 01",
+      "source": "olivetti",
+      "dataset_target": 0
+    },
+    "1": {
+      "display_name": "模拟住户 02",
+      "source": "olivetti",
+      "dataset_target": 1
+    },
+    "2": {
+      "display_name": "模拟住户 03",
+      "source": "olivetti",
+      "dataset_target": 2
+    },
+    "3": {
+      "display_name": "模拟住户 04",
+      "source": "olivetti",
+      "dataset_target": 3
+    },
+    "5": {
+      "display_name": "模拟住户 05",
+      "source": "olivetti",
+      "dataset_target": 5
+    },
+    "6": {
+      "display_name": "模拟住户 06",
+      "source": "olivetti",
+      "dataset_target": 6
+    },
+    "7": {
+      "display_name": "模拟住户 07",
+      "source": "olivetti",
+      "dataset_target": 7
+    },
+    "8": {
+      "display_name": "模拟住户 08",
+      "source": "olivetti",
+      "dataset_target": 8
+    },
+    "9": {
+      "display_name": "模拟住户 09",
+      "source": "olivetti",
+      "dataset_target": 9
+    },
+    "10": {
+      "display_name": "模拟住户 10",
+      "source": "olivetti",
+      "dataset_target": 10
+    },
+    "11": {
+      "display_name": "模拟住户 11",
+      "source": "olivetti",
+      "dataset_target": 11
+    },
+    "12": {
+      "display_name": "模拟住户 12",
+      "source": "olivetti",
+      "dataset_target": 12
+    },
+    "13": {
+      "display_name": "模拟住户 13",
+      "source": "olivetti",
+      "dataset_target": 13
+    },
+    "14": {
+      "display_name": "模拟住户 14",
+      "source": "olivetti",
+      "dataset_target": 14
+    },
+    "17": {
+      "display_name": "模拟住户 15",
+      "source": "olivetti",
+      "dataset_target": 17
+    },
+    "18": {
+      "display_name": "模拟住户 16",
+      "source": "olivetti",
+      "dataset_target": 18
+    },
+    "20": {
+      "display_name": "模拟住户 17",
+      "source": "olivetti",
+      "dataset_target": 20
+    },
+    "21": {
+      "display_name": "模拟住户 18",
+      "source": "olivetti",
+      "dataset_target": 21
+    },
+    "22": {
+      "display_name": "模拟住户 19",
+      "source": "olivetti",
+      "dataset_target": 22
+    },
+    "23": {
+      "display_name": "模拟住户 20",
+      "source": "olivetti",
+      "dataset_target": 23
+    },
+    "24": {
+      "display_name": "模拟住户 21",
+      "source": "olivetti",
+      "dataset_target": 24
+    },
+    "25": {
+      "display_name": "模拟住户 22",
+      "source": "olivetti",
+      "dataset_target": 25
+    },
+    "27": {
+      "display_name": "模拟住户 23",
+      "source": "olivetti",
+      "dataset_target": 27
+    },
+    "28": {
+      "display_name": "模拟住户 24",
+      "source": "olivetti",
+      "dataset_target": 28
+    },
+    "29": {
+      "display_name": "模拟住户 25",
+      "source": "olivetti",
+      "dataset_target": 29
+    },
+    "30": {
+      "display_name": "模拟住户 26",
+      "source": "olivetti",
+      "dataset_target": 30
+    },
+    "31": {
+      "display_name": "模拟住户 27",
+      "source": "olivetti",
+      "dataset_target": 31
+    },
+    "32": {
+      "display_name": "模拟住户 28",
+      "source": "olivetti",
+      "dataset_target": 32
+    },
+    "33": {
+      "display_name": "模拟住户 29",
+      "source": "olivetti",
+      "dataset_target": 33
+    },
+    "34": {
+      "display_name": "模拟住户 30",
+      "source": "olivetti",
+      "dataset_target": 34
+    },
+    "35": {
+      "display_name": "模拟住户 31",
+      "source": "olivetti",
+      "dataset_target": 35
+    },
+    "36": {
+      "display_name": "模拟住户 32",
+      "source": "olivetti",
+      "dataset_target": 36
+    },
+    "37": {
+      "display_name": "模拟住户 33",
+      "source": "olivetti",
+      "dataset_target": 37
+    },
+    "38": {
+      "display_name": "模拟住户 34",
+      "source": "olivetti",
+      "dataset_target": 38
+    },
+    "39": {
+      "display_name": "模拟住户 35",
+      "source": "olivetti",
+      "dataset_target": 39
+    }
+  }
+}

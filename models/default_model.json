@@ -1,0 +1,5 @@
+{
+  "model_key": "hog_logistic",
+  "model_file": "hog_logistic.joblib",
+  "selection_rule": "open_set_accuracy - false_accept_rate - wrong_identity_accept_rate"
+}

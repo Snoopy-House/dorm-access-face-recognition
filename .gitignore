@@ -1,0 +1,26 @@
+# 运行缓存与临时文件
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.log
+*.zip
+*.mp4
+
+# 待修改的最终交付材料：定稿前暂不上传
+基于人脸识别的模拟宿舍门禁系统_项目报告.docx
+基于人脸识别的模拟宿舍门禁系统_项目报告.pdf
+
+# 本机个人自建库数据与识别日志：不上传到 GitHub
+models/personal_profiles.json
+models/personal_templates.npz
+data/access_logs.csv
+_private_backup/
+video_raw/
+
+# 公开数据集本地缓存（按 README 说明首次运行自动下载）
+data/olivetti_py3.pkz
+
+# 系统临时文件
+.DS_Store
+Thumbs.db
+~$*.docx
